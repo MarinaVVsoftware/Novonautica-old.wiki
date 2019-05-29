@@ -18,9 +18,9 @@
 ## Cuenta de correo
 1. Dirigirte a ´Plesk > Domains > Novonautica > Mail > Mail address´, agregar nueva cuenta de correo admin y copiar la contraseña.
 
-## Configuracion del sistema en el servidor
+## Configuración del sistema en el servidor
 1. Acceder a la consola de Linux(SSH) al sistema como root.
-2. Cambiarse al usuario de "novonautica" que se habia creado en el punto 2, paso 1, utilizando `su - novonautiva`.
+2. Cambiarse al usuario de "novonautica" que se había creado en el punto 2, paso 1, utilizando `su - novonautica`.
 3. Cambiar de directorio a la carpeta de novonautica(del dominio). Este es un ejemplo de donde esta alojado los dominios: https://docs.plesk.com/en-US/onyx/administrator-guide/web-hosting/website-directory-structure.68695/
 4. Verificar que este instalado composer en el sistema con `composer --version`.
 5. Realizar la exportación de la variable de entorno con `export SYMFONY_ENV=prod`.
@@ -36,7 +36,7 @@
 *     mailer_user: admin@novonautica.com (el usuario de correo que se creo en el punto 5)
 *     mailer_password: password elegido para la cuenta de correo
 *     Secret: Cadena de texto al azar, esta la usa el sistema como una llave para encintar las sesiones.
-8. Una vez concluido la instalación, cambiar de directorio a la carpeta raiz del projecto y verificar si existe el archivo `.bash_profile`, si no existe generarlo con `touch .bash_profile` y dentro del archivo escribir lo siguiente `export SYMFONY_ENV=prod` para que el sistema se quede en modo producción.
+8. Una vez concluido la instalación, cambiar de directorio a la carpeta raíz del proyecto y verificar si existe el archivo `.bash_profile`, si no existe generarlo con `touch .bash_profile` y dentro del archivo escribir lo siguiente `export SYMFONY_ENV=prod` para que el sistema se quede en modo producción.
 
 
 ## Pistas
