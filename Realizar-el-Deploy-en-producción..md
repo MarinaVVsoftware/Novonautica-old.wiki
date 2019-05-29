@@ -6,7 +6,7 @@
 5. Configurar el projecto en la extensión de git.
 6. Apuntarlo el repositorio a la carpeta especifica del dominio.
 
-## Configuarar el dominio para el sistema
+## Configurar el dominio para el sistema
 1. En `Plesk > Domains > Novonautiva > Web Hosting Access`,  aregar un usuario de sistema y permitirle el accesos `SSH` usando `/bin/bash`.
 2. En `Plesk > Domains > Novonautiva > Hosting Settings`, cambiar `Document Root` de `/httpdocs` a la carpeta pública del sistema `/novonautica/web`.
 3. Agregar la redirección permanente a HTTPS sólo en caso de que ya haya sido tranferido el dominio.
