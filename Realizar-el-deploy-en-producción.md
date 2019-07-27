@@ -32,6 +32,7 @@
 *     database_user: nombre del usuario que elegiste para la DB
 *     database_password: el password del usuario
 *     mailer_transport: smtp
+*     mailer_port: 25
 *     mailer_host: novonautica.com
 *     mailer_user: admin@novonautica.com (el usuario de correo que se creo en el punto 5)
 *     mailer_password: password elegido para la cuenta de correo
