@@ -46,3 +46,17 @@
    * Cambiar al usuario de `novonautica` y ejecutar `export SYMFONY_ENV=prod`, una vez hecho instalar las dependencias de 
      nuevo con `composer install --no-dev --optimize-autoloader`.
 2. En caso de querer enlistar el directorio actual en la consola, ejecutar `ls -plutona`.
+
+## Fix para PDF Visualizer
+
+En caso que falle la visualización de los PDF's (arroje error 500) un error puede ser la librería que los pinta. se llama wkhtmltopdf. Hay que asegurarse que está instalado en el servidor, usando los siguientes comandos:
+
+https://github.com/JazzCore/python-pdfkit/wiki/Using-wkhtmltopdf-without-X-server
+```
+pt-get install wkhtmltopdf
+apt-get install xvfb
+printf '#!/bin/bash\nxvfb-run -a --server-args="-screen 0, 1024x768x24" /usr/bin/wkhtmltopdf -q $*' > /usr/bin/wkhtmltopdf.sh
+chmod a+x /usr/bin/wkhtmltopdf.sh
+ln -s /usr/bin/wkhtmltopdf.sh /usr/local/bin/wkhtmltopdf
+wkhtmltopdf http://www.google.com output.pdf
+```
