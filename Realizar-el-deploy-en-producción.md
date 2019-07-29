@@ -53,7 +53,7 @@ En caso que falle la visualización de los PDF's (arroje error 500) un error pue
 
 https://github.com/JazzCore/python-pdfkit/wiki/Using-wkhtmltopdf-without-X-server
 ```
-pt-get install wkhtmltopdf
+apt-get install wkhtmltopdf
 apt-get install xvfb
 printf '#!/bin/bash\nxvfb-run -a --server-args="-screen 0, 1024x768x24" /usr/bin/wkhtmltopdf -q $*' > /usr/bin/wkhtmltopdf.sh
 chmod a+x /usr/bin/wkhtmltopdf.sh
