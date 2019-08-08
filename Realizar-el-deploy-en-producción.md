@@ -60,3 +60,7 @@ chmod a+x /usr/bin/wkhtmltopdf.sh
 ln -s /usr/bin/wkhtmltopdf.sh /usr/local/bin/wkhtmltopdf
 wkhtmltopdf http://www.google.com output.pdf
 ```
+
+## Fix de error SQL[HY000] Access denied for "root@localhost"
+
+> php bin/console cache:clear
