@@ -64,3 +64,7 @@ wkhtmltopdf http://www.google.com output.pdf
 ## Fix de error SQL[HY000] Access denied for "root@localhost"
 
 > php bin/console cache:clear
+> php bin/console cache:warmup
+> php bin/console doctrine:cache:clear-metadata
+> php bin/console doctrine:cache:clear-query
+> php bin/console doctrine:cache:clear-result
